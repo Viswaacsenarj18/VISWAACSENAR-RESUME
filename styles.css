@@ -1,0 +1,206 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    height: auto;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    height: auto;
+    margin: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+@media screen and (max-width: 1200px) {
+    fieldset {
+        width: 90% !important;
+        max-width: 850px;
+        margin: 10px auto !important;
+        padding: 25px;
+        border: 1px solid;
+        min-width: 0;
+    }
+
+    fieldset > div:first-child {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 15px;
+    }
+
+    fieldset > div:nth-child(2) {
+        margin-top: 15px !important;
+    }
+
+    img {
+        flex-shrink: 0;
+        max-width: 100%;
+        object-fit: cover;
+    }
+
+    p {
+        line-height: 1.5;
+        overflow-wrap: break-word;
+    }
+
+    a {
+        overflow-wrap: anywhere;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    body {
+        padding: 15px;
+    }
+
+    fieldset {
+        width: 95% !important;
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h3 {
+        font-size: 17px;
+    }
+
+    img {
+        width: 120px;
+        height: 120px;
+    }
+
+    p, li {
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    fieldset {
+        width: 100% !important;
+        margin: 10px auto !important;
+        padding: 20px;
+    }
+
+    fieldset > div:first-child {
+        gap: 10px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h3 {
+        font-size: 16px;
+    }
+
+    img {
+        width: 100px;
+        height: 100px;
+    }
+
+    p, li {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    body {
+        padding: 5px;
+    }
+
+    fieldset {
+        width: 100% !important;
+        margin: 5px auto !important;
+        padding: 15px;
+        border: 1px solid;
+    }
+
+    fieldset > div:first-child {
+        gap: 8px;
+    }
+
+    fieldset > div:nth-child(2) {
+        margin-top: 12px !important;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    h3 {
+        font-size: 14px;
+    }
+
+    img {
+        width: 80px;
+        height: 80px;
+    }
+
+    p, li {
+        font-size: 12px;
+    }
+
+    ul {
+        padding-left: 20px;
+    }
+
+    a {
+        overflow-wrap: anywhere;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    fieldset {
+        padding: 10px;
+    }
+
+    fieldset > div:first-child {
+        gap: 5px;
+    }
+
+    h1 {
+        font-size: 17px;
+    }
+
+    h3 {
+        font-size: 13px;
+    }
+
+    img {
+        width: 65px;
+        height: 65px;
+    }
+
+    p, li {
+        font-size: 11px;
+    }
+}
+
+@media print {
+    html, body {
+        height: auto;
+        overflow: visible;
+        margin: 0;
+        padding: 0;
+    }
+
+    fieldset {
+        width: 100% !important;
+        max-width: 100%;
+        margin: 0 !important;
+        border: none;
+    }
+}
